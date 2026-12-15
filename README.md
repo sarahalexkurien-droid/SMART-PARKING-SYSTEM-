@@ -48,7 +48,7 @@ Software & Tools:
 Watch the working demonstration of the Smart Car Parking System:
 
 "▶️ Watch the Project Demo" 
-https://youtu.be/UIajo8Qqve8
+https://youtu.be/UIajo8Qqve8 , 
 https://youtube.com/shorts/Dw4AXlpjSE4?feature=share
 
 
